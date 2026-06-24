@@ -13,6 +13,9 @@ export default defineConfig({
     }),
   ],
   theme: {
+    fontFamily: {
+      sans: ['Inter', 'sans-serif'],
+    },
     colors: {
       primary: '#2F80ED',
       'primary-dark': '#1A5FB4',
