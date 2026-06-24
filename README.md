@@ -1,191 +1,220 @@
-# ArchConnect - Design Dreams. Build Realities.
+# ArchConnect - Connecting Vision with Design
 
-A modern, architecturally-themed React web application that connects Users (Clients), Architects, and Dealers in a seamless construction ecosystem.
+A direct-to-professional marketplace connecting Homeowners, Renters, and Real Estate Developers with Architects, Interior Designers, and Design Firms.
 
-## 🎨 Features
+## 📚 **NEW USER? START HERE!**
 
-- **Role-Based Dashboards**: Separate experiences for Users, Architects, and Dealers
-- **Find & Connect**: Users find architects, architects find clients, dealers manage supply requests
-- **Project Management**: Track projects from concept to completion
-- **Real-Time Chat**: Discussion interface for project collaboration
-- **Payment Flow**: Integrated consultation fees and payment tracking
-- **ArcAI Assistant**: Role-specific AI chat support
-- **Blueprint-Inspired UI**: Modern architectural theme with UNO CSS styling
+👉 **Read [START_HERE.md](./START_HERE.md) first** - Complete navigation guide  
+👉 **Then [QUICKSTART.md](./QUICKSTART.md)** - Get running in 2 minutes  
+👉 **Check [PROJECT_STATUS.md](./PROJECT_STATUS.md)** - What's built, what's not
+
+---
 
 ## 🚀 Tech Stack
 
-- **React 18** - UI Framework
-- **React Router DOM** - Navigation
-- **UNO CSS** - Utility-first styling
-- **Vite** - Build tool
-- **LocalStorage** - User session management
+- **Frontend Framework**: React 18+ (Functional Components + Hooks)
+- **Routing**: React Router DOM v6
+- **Styling**: UnoCSS (Atomic CSS Engine)
+- **Animations**: Framer Motion
+- **Icons**: React Icons
+- **State Management**: Zustand
+- **Charts**: Recharts
+- **Date Handling**: date-fns
+- **Notifications**: React Hot Toast
 
 ## 📦 Installation
 
-1. **Clone the repository**
-   ```bash
-   cd d:\arch2
-   ```
+```bash
+# Install dependencies
+npm install
 
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
+# Start development server
+npm run dev
 
-3. **Start development server**
-   ```bash
-   npm run dev
-   ```
+# Build for production
+npm run build
 
-4. **Open in browser**
-   Navigate to `http://localhost:5173`
+# Preview production build
+npm run preview
+```
 
-## 📁 Project Structure
+## 🏗️ Project Structure
 
 ```
 src/
-├── components/
-│   ├── Navbar.jsx              # Role-based navigation
-│   ├── ChatComponent.jsx       # ArcAI chat assistant
-│   └── PaymentCard.jsx         # Payment summary card
-├── pages/
-│   ├── LandingPage.jsx         # Homepage with hero section
-│   ├── Register.jsx            # User registration
-│   ├── Login.jsx               # User authentication
-│   ├── UserDashboard.jsx       # Client dashboard
-│   ├── ArchitectDashboard.jsx  # Architect dashboard
-│   ├── DealerDashboard.jsx     # Dealer dashboard
-│   ├── ProjectDiscussion.jsx   # Project chat & files
-│   └── PaymentPage.jsx         # Payment processing
-├── App.jsx                     # Main app with routing
-├── main.jsx                    # Entry point
-└── index.css                   # Global styles
+├── assets/          # Images and icons
+├── components/      # Reusable UI components
+│   ├── common/      # Button, Badge, Avatar, Tag, etc.
+│   ├── layout/      # Navbar, Footer, Sidebar
+│   ├── cards/       # ProfessionalCard, ProjectCard, etc.
+│   ├── forms/       # Form components
+│   └── ...
+├── data/            # Mock data (architects, designers, projects, etc.)
+├── hooks/           # Custom React hooks
+├── pages/           # Page components
+├── routes/          # Routing configuration
+├── services/        # API and business logic
+├── store/           # Zustand state management
+├── styles/          # Global styles
+└── utils/           # Utility functions
 ```
-
-## 🎭 User Roles
-
-### 👤 Client (User)
-- Find and connect with architects
-- Create and manage projects
-- Track project progress
-- Make consultation payments
-- Chat with ArcAI for design advice
-
-### 📐 Architect
-- Browse available client projects
-- Accept and manage projects
-- Update project progress
-- Collaborate with clients
-- Order materials from dealers
-
-### 🚚 Dealer
-- Manage material inventory
-- Handle supply requests
-- Track orders and deliveries
-- Manage pricing and stock levels
-- Get business insights from ArcAI
 
 ## 🎨 Design System
 
 ### Colors
-- **Primary**: `#4A5568` (Slate Gray)
-- **Secondary**: `#A0AEC0` (Light Gray)
-- **Accent**: `#5A7C9E` (Steel Blue)
-- **Beige**: `#F5F1E8`
-- **Blueprint**: `#E8F1F5`
+- Primary: #2F80ED
+- Secondary: #56CCF2
+- Accent: #6FCF97
+- Surface: #F8FAFC
+- Text Base: #1F2937
 
 ### Typography
-- **Primary**: Poppins, Inter
-- **Architectural**: Cinzel (serif)
+- Display: Syne (Headlines)
+- Body: Inter (UI Text)
+- Mono: JetBrains Mono (Code)
 
-### Components
-- Glassmorphic cards
-- Neumorphic effects
-- Blueprint grid backgrounds
-- Smooth transitions and animations
+### Spacing
+- Base Grid: 4px
+- Scale: 4, 8, 12, 16, 20, 24, 32, 40, 48, 64px
 
 ## 🔑 Key Features
 
-### Landing Page
-- Hero section with tagline
-- Role descriptions
-- How it works section
-- Stats showcase
-- Footer with links
+- **AI Matching Engine**: Smart professional matching based on project requirements
+- **Real-time Messaging**: Secure client-professional communication
+- **Portfolio Showcase**: Beautiful masonry grid layouts
+- **Booking System**: Integrated consultation scheduling
+- **Role-based Access**: Client, Professional, Firm, and Admin roles
+- **Responsive Design**: Mobile-first approach
+- **Advanced Search**: Debounced search with URL-synced filters
 
-### Authentication
-- Role-based registration
-- Secure login
-- LocalStorage session management
+## 📱 Pages
 
-### Dashboards
-- **User**: Find architects, manage projects, ArcAI chat
-- **Architect**: Find clients, manage ongoing projects, track earnings
-- **Dealer**: Supply requests, inventory management, stock alerts
+### Public Pages
+- Landing Page with AI Match Widget
+- Professional Discovery (Search & Filter)
+- Professional Profiles
+- Portfolio Showcase
+- Pricing
+- Blog
+- About & Contact
 
-### Project Discussion
-- Real-time chat interface
-- File upload and sharing
-- Payment tracking
-- Progress monitoring
+### Protected Pages
+- Client Dashboard
+- Professional Dashboard
+- Project Posting
+- Project Marketplace
+- Messaging System
+- Booking/Consultation
+- Notifications Center
+- Saved Professionals
 
-### Payment System
-- Multiple payment methods (Card, UPI, Net Banking)
-- Secure transaction flow
-- Payment success animation
-- Transaction receipts
+### Admin
+- Admin Panel with Analytics
+- User Management
+- Project Management
+- Review Moderation
 
-### ArcAI Chat
-- Context-aware responses based on user role
-- Design suggestions for clients
-- Layout ideas for architects
-- Inventory insights for dealers
+## 🔐 Authentication
 
-## 🛠️ Development
+The app uses Zustand for auth state management with localStorage persistence. Mock authentication is implemented for demo purposes.
 
-### Build for production
-```bash
-npm run build
-```
+### Roles
+- `client` - Homeowners, Renters, Developers
+- `architect` - Architects
+- `designer` - Interior Designers
+- `firm` - Design Firms
+- `admin` - System Administrators
 
-### Preview production build
-```bash
-npm run preview
-```
+## 📊 Mock Data
 
-## 📱 Responsive Design
+Comprehensive mock data includes:
+- 50 Architects
+- 50 Interior Designers
+- 20 Design Firms
+- 100 Projects
+- 500 Reviews
+- 100 Message Conversations
+- 20 Blog Posts
 
-- Mobile-first approach
-- Hamburger menu for mobile
-- Responsive grid layouts
-- Touch-friendly interactions
+All with realistic Indian names, cities, and currency (₹).
 
-## 🔒 Security Features
+## 🎯 AI Matching Algorithm
 
-- Encrypted payment information
-- SSL encryption indicators
-- Secure session management
-- Form validation
+Scoring factors (total: ~130 points):
+- City match: +30
+- Budget overlap: +25
+- Style match: +20
+- Specialization match: +15
+- Rating weight: +15 (normalized)
+- Availability: +10
+- Verification: +8
+- Experience: +7
+- Project count: +5
+- Response time: +5
 
-## 🚀 Future Enhancements
+## 🛠️ Development Notes
 
-- [ ] Real backend integration
-- [ ] WebSocket for real-time chat
-- [ ] Advanced project analytics
-- [ ] Email notifications
-- [ ] Document e-signatures
-- [ ] 3D model viewer
-- [ ] Virtual site tours
-- [ ] Multi-language support
+### Component Guidelines
+- Use functional components only
+- Implement proper prop validation
+- Follow atomic design principles
+- Ensure accessibility (WCAG AA)
+- Respect `prefers-reduced-motion`
 
-## 📄 License
+### Animation Guidelines
+- Page transitions: fade + Y slide
+- Cards: fade + scaleY on viewport enter
+- Hover states: translateY(-4px) + shadow
+- Use Framer Motion throughout
 
-This project is created for demonstration purposes.
+### Responsive Breakpoints
+- Mobile: < 640px
+- Tablet: 640-1024px
+- Desktop: > 1024px
+- Wide: > 1440px (max-width: 1280px)
 
-## 👥 Credits
+## 🚧 TODO: Complete Implementation
 
-Built with ❤️ for the construction and architecture community.
+The foundation is built. To complete the app, create these remaining files:
 
----
+### Components to Create
 
-**ArchConnect** - Connecting the construction ecosystem, one project at a time.
+#### Common Components
+- `Badge.jsx` - Status badges and tags
+- `Avatar.jsx` - User avatars with fallback
+- `Tag.jsx` - Chips/pills for categories
+- `Divider.jsx` - Section dividers
+- `Loader.jsx` - Loading spinners
+- `SkeletonLoader.jsx` - Skeleton screens
+
+#### Card Components
+- `ProfessionalCard.jsx` - Professional listings
+- `ProjectCard.jsx` - Project tiles
+- `BlogCard.jsx` - Blog post cards
+- `ReviewCard.jsx` - Review display
+
+#### Form Components
+- `InputField.jsx` - Text inputs
+- `SelectField.jsx` - Dropdown selects
+- `FileUpload.jsx` - File upload with preview
+- `RangeSlider.jsx` - Budget/area sliders
+
+#### Modal Components
+- `BookingModal.jsx` - Consultation booking
+- `HireModal.jsx` - Hire confirmation
+- `LoginPromptModal.jsx` - Auth prompts
+
+### Pages to Create
+
+- All dashboard pages
+- Post Project flow
+- Messaging interface
+- Booking system
+- Profile pages
+- Admin panel
+
+See the original prompt for detailed specs on each page.
+
+## 📝 License
+
+© 2025 ArchConnect. All rights reserved.

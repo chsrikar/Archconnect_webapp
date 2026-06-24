@@ -1,34 +1,88 @@
-import {
-  defineConfig,
-  presetUno,
-  presetAttributify,
-  presetIcons,
-  transformerDirectives,
-  transformerVariantGroup,
-} from 'unocss'
+// FILE: uno.config.js
+import { defineConfig, presetUno, presetWebFonts } from 'unocss';
 
 export default defineConfig({
   presets: [
     presetUno(),
-    presetAttributify(),
-    presetIcons(),
-  ],
-  transformers: [
-    transformerDirectives(),
-    transformerVariantGroup(),
+    presetWebFonts({
+      fonts: {
+        display: 'Syne:400,600,700,800',
+        sans: 'Inter:300,400,500,600,700',
+        mono: 'JetBrains Mono:400,500,600',
+      },
+    }),
   ],
   theme: {
     colors: {
-      primary: '#4A5568',
-      secondary: '#A0AEC0',
-      accent: '#5A7C9E',
-      beige: '#F5F1E8',
-      steel: '#718096',
-      blueprint: '#E8F1F5',
+      primary: '#2F80ED',
+      'primary-dark': '#1A5FB4',
+      secondary: '#56CCF2',
+      accent: '#6FCF97',
+      surface: '#F8FAFC',
+      card: '#FFFFFF',
+      'text-base': '#1F2937',
+      'text-muted': '#6B7280',
+      'text-light': '#9CA3AF',
+      success: '#22C55E',
+      warning: '#F59E0B',
+      error: '#EF4444',
+      border: '#E5E7EB',
+      overlay: 'rgba(0, 0, 0, 0.45)',
     },
-    fontFamily: {
-      sans: ['Poppins', 'Inter', 'system-ui', 'sans-serif'],
-      architectural: ['Cinzel', 'serif'],
+    borderRadius: {
+      sm: '6px',
+      md: '12px',
+      lg: '20px',
+      xl: '32px',
+      full: '9999px',
+    },
+    boxShadow: {
+      card: '0 2px 12px rgba(47, 128, 237, 0.08)',
+      hover: '0 8px 32px rgba(47, 128, 237, 0.18)',
+      modal: '0 24px 64px rgba(0, 0, 0, 0.18)',
+    },
+    fontSize: {
+      xs: '12px',
+      sm: '14px',
+      base: '16px',
+      lg: '18px',
+      xl: '20px',
+      '2xl': '24px',
+      '3xl': '30px',
+      '4xl': '36px',
+      '5xl': '48px',
+      '6xl': '60px',
+    },
+    spacing: {
+      1: '4px',
+      2: '8px',
+      3: '12px',
+      4: '16px',
+      5: '20px',
+      6: '24px',
+      8: '32px',
+      10: '40px',
+      12: '48px',
+      16: '64px',
     },
   },
-})
+  shortcuts: {
+    'btn-primary': 'bg-primary text-white px-6 py-3 rounded-md font-semibold hover:bg-primary-dark transition-all duration-300 cursor-pointer',
+    'btn-secondary': 'bg-secondary text-white px-6 py-3 rounded-md font-semibold hover:opacity-90 transition-all duration-300 cursor-pointer',
+    'btn-outline': 'border-2 border-primary text-primary px-6 py-3 rounded-md font-semibold hover:bg-primary hover:text-white transition-all duration-300 cursor-pointer',
+    'card-base': 'bg-card rounded-lg shadow-card p-6 transition-all duration-300',
+    'card-hover': 'bg-card rounded-lg shadow-card p-6 hover:shadow-hover hover:-translate-y-1 transition-all duration-300 cursor-pointer',
+    'input-base': 'w-full px-4 py-3 border border-border rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all',
+    'badge': 'inline-flex items-center px-3 py-1 rounded-full text-sm font-medium',
+    'badge-primary': 'bg-primary/10 text-primary',
+    'badge-success': 'bg-success/10 text-success',
+    'badge-warning': 'bg-warning/10 text-warning',
+    'text-gradient': 'bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent',
+  },
+  safelist: [
+    'i-carbon-checkmark-filled',
+    'i-carbon-star-filled',
+    'i-carbon-location',
+    'i-carbon-user-avatar',
+  ],
+});
